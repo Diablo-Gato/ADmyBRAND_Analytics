@@ -1,1 +1,7 @@
-node_modules
+# Ignore node modules and build output
+node_modules/
+.next/
+venv/
+netlify.toml
+.DS_Store
+*.log
